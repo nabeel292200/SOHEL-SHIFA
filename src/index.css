@@ -415,7 +415,7 @@ h1,h2,h3{ margin:0; font-weight:500; }
 /* ============================================================
    NIKKAH
 ============================================================ */
-#nikkah{
+#nikkah, #walima{
   background-image:url('/assets/images/nikkah-bg.png');
   background-size:cover;
   background-position:center center;
